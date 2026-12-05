@@ -3,6 +3,7 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { getProject } from "@/lib/projects";
 import { site } from "@/lib/site";
+import { AbMark } from "@/components/site/Logo";
 
 /* Share images (Open Graph / X cards), drawn at build time. Charcoal like the
    site, with the project's accent on case studies. */
@@ -26,8 +27,8 @@ export async function siteOg(kicker = "Portfolio") {
       <div style={{ display: "flex", width: "100%", height: "100%", background: BG, color: INK, padding: 64 }}>
         <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", flex: 1, paddingRight: 48 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 12, color: MUTED, fontSize: 24, letterSpacing: 2 }}>
-            <div style={{ width: 10, height: 10, borderRadius: 10, background: PINK }} />
-            {kicker.toUpperCase()}
+            <AbMark size={44} ink={INK} stem={PINK} weight={4} />
+            <span style={{ marginLeft: 6 }}>{kicker.toUpperCase()}</span>
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div style={{ display: "flex", fontSize: 70, letterSpacing: -2.5, lineHeight: 1, whiteSpace: "nowrap" }}>
@@ -74,7 +75,10 @@ export async function caseStudyOg(slug: string) {
           </div>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginTop: 14 }}>
             <div style={{ fontSize: 52, letterSpacing: -1.5, lineHeight: 1.05, maxWidth: 820 }}>{p.title}</div>
-            <div style={{ fontSize: 22, color: MUTED }}>{site.name}</div>
+            <div style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 22, color: MUTED }}>
+              <AbMark size={34} ink={INK} stem={PINK} weight={4} />
+              {site.name}
+            </div>
           </div>
         </div>
       </div>

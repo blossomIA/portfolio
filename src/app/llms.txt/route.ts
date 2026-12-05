@@ -35,7 +35,7 @@ ${projects.map((p) => `- [${p.name}: ${p.title}](${u}${p.href}): ${SUMMARIES[p.s
 - [Home](${u}/): introduction, selected work, services, testimonials and contact
 - [Projects](${u}/projects): every case study and exploration
 - [About](${u}/me): her background, approach, process and life outside work
-- [Résumé](${u}/resume): experience timeline (Seashell Labs / LinkBridge Consulting, Meerge / Megadel Africa, FunMondayCo., GoMyCode) and the PDF
+- [Résumé](${u}/resume): experience timeline (Seashell Labs, Megadel Africa (Meerge), Abstract9 Designs, GoMyCode) and the PDF
 
 ## Optional
 

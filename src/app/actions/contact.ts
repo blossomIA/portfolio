@@ -57,7 +57,7 @@ export async function sendContact(_prev: ContactState, form: FormData): Promise<
     console.error("Contact form: RESEND_API_KEY, CONTACT_TO_EMAIL or CONTACT_FROM_EMAIL is not set.");
     return {
       status: "error",
-      message: "The form isn't connected yet. Please email hello@amarachiblossom.com instead.",
+      message: "The form isn't connected yet. Please email hello@amarachi.work instead.",
       values,
     };
   }
@@ -95,7 +95,7 @@ export async function sendContact(_prev: ContactState, form: FormData): Promise<
   } catch {
     return {
       status: "error",
-      message: "Something went wrong sending that. Please try again, or email hello@amarachiblossom.com.",
+      message: "Something went wrong sending that. Please try again, or email hello@amarachi.work.",
       values,
     };
   }

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { pageMeta } from "@/lib/meta";
 import "@/styles/resume.css";
 
-export const metadata: Metadata = pageMeta({ title: "Résumé", description: "A continuous thread: product design roles at Seashell Labs, Meerge and FunMondayCo, and where it started at GoMyCode.", path: "/resume" });
+export const metadata: Metadata = pageMeta({ title: "Résumé", description: "A continuous thread: product design roles at Seashell Labs, Megadel Africa and Abstract9 Designs, and where it started at GoMyCode.", path: "/resume" });
 
 /**
  * The download points at Google Drive when NEXT_PUBLIC_RESUME_DRIVE_ID is set
@@ -25,25 +25,25 @@ type Role = {
 
 const ROLES: Role[] = [
   {
-    year: "2026",
-    type: "Full-time",
-    role: "Product Designer",
-    org: "Seashell Labs / LinkBridge Consulting",
-    body: "Led creation of a company-wide design system serving three product squads. Established component contracts, token architecture, and documentation standards, becoming the single source of truth across design and engineering.",
-  },
-  {
     year: "2025",
-    type: "Full-time",
+    type: "Full-time · Remote",
     role: "Product Designer",
-    org: "Meerge / Megadel Africa",
-    body: "Redesigned core supplier discovery and onboarding flows for a pan-African B2B platform. Worked closely with PMs and engineers to reduce friction in the user journey, driving measurable improvements in activation and engagement.",
+    org: "Seashell Labs",
+    body: "Led a company-wide design system serving three product squads: component contracts, token architecture and documentation that became the single source of truth for design and engineering. I also take designs out of Figma and into working React and Next.js components with Claude Code, Cursor and MCP.",
   },
   {
     year: "2024",
-    type: "Freelance",
-    role: "Product Design Intern",
-    org: "FunMondayCo.",
-    body: "Delivered UX strategy, user research, wireframes, and high-fidelity UI for early stage startups across fintech, edtech and e-commerce. Developed a discipline of asking difficult questions before opening any design tool.",
+    type: "Full-time",
+    role: "Product Designer",
+    org: "Megadel Africa (Meerge)",
+    body: "Redesigned supplier discovery and onboarding for a pan-African B2B platform serving restaurants. Designed and tested restaurant management tools with PMs and engineers, and set up the design-system guidelines behind them.",
+  },
+  {
+    year: "2023",
+    type: "Full-time",
+    role: "Product Designer",
+    org: "Abstract9 Designs",
+    body: "Ran end-to-end design for client products: research, wireframes, prototypes and iteration in Figma and Sketch, with style guides and specifications that kept brand and UI consistent through handoff.",
   },
   {
     year: "2023",
@@ -55,12 +55,15 @@ const ROLES: Role[] = [
   },
 ];
 
-/** The one call to action: download the PDF. */
+/** Download the résumé as a PDF, or as Word for anyone who needs to edit or upload it. */
 function Cta() {
   return (
     <div className="rs-actions">
       <a className="btn btn-solid" href={DOWNLOAD} download="Amarachi-Blossom-Resume.pdf">
-        Download résumé
+        Download PDF
+      </a>
+      <a className="btn btn-line" href="/resume.docx" download="Amarachi-Blossom-Resume.docx">
+        Word (.docx)
       </a>
     </div>
   );

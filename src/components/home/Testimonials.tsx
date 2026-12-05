@@ -25,7 +25,7 @@ const quotes = [
     quote:
       "Amarachi doesn't just design screens, she designs outcomes. She identified problems we hadn't articulated yet and moved the metrics we did care about.",
     name: "Dr. B",
-    role: "CEO, Seashells Lab / LinkBridge Consulting",
+    role: "CEO, Seashell Labs / LinkBridge Consulting",
     avatar: "drb",
   },
   {

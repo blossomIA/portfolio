@@ -1,5 +1,5 @@
 import { ImageResponse } from "next/og";
-import { Bloom } from "./icon";
+import { AbMark } from "@/components/site/Logo";
 
 // Home-screen icon (iOS rounds the corners itself, so the square is full-bleed).
 export const size = { width: 180, height: 180 };
@@ -18,7 +18,7 @@ export default function AppleIcon() {
           background: "#121114",
         }}
       >
-        <Bloom size={132} />
+        <AbMark size={124} ink="#f3f1ea" stem="#f472b6" weight={3.8} />
       </div>
     ),
     size,

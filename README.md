@@ -1,6 +1,6 @@
 # Amarachi Blossom — Portfolio
 
-Personal portfolio for [Amarachi Blossom](https://amarachiblossom.com), Product Designer.
+Personal portfolio for [Amarachi Blossom](https://amarachi.work), Product Designer.
 
 ## Stack
 

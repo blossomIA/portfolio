@@ -13,9 +13,9 @@ const projectTypes = [
 const budgets = ["Under $5k", "$5k – $15k", "$15k – $30k", "Let's discuss"];
 
 const channels = [
-  { href: "mailto:hello@amarachiblossom.com", label: "Email", value: "hello@amarachiblossom.com", hc: "var(--pink)" },
+  { href: "mailto:hello@amarachi.work", label: "Email", value: "hello@amarachi.work", hc: "var(--pink)" },
   { href: "https://linkedin.com/in/amarachiblossom", label: "LinkedIn", value: "linkedin.com/in/amarachiblossom", hc: "var(--purple)" },
-  { href: "https://amarachiblossom.com", label: "Website", value: "amarachiblossom.com", hc: "var(--cyan)" },
+  { href: "https://amarachi.work", label: "Website", value: "amarachi.work", hc: "var(--cyan)" },
 ];
 
 const initial: ContactState = { status: "idle" };
@@ -154,8 +154,8 @@ export function Contact() {
         )}
       </div>
       <div className="wrap">
-        <a className="big-mail" href="mailto:hello@amarachiblossom.com">
-          hello@amarachiblossom.com
+        <a className="big-mail" href="mailto:hello@amarachi.work">
+          hello@amarachi.work
         </a>
       </div>
     </section>
